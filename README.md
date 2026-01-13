@@ -1,6 +1,6 @@
 <img width="785" height="877" alt="image" src="https://github.com/user-attachments/assets/84a2fd67-1616-4f4c-97e9-4139a47d9b1e" />
 
-# Automatic News Data Extraction using RSS and HTML Tables
+# Web Data Extraction and CSV Generation
 
 ## Overview
 This project focuses on extracting structured data from the web using Python.  
